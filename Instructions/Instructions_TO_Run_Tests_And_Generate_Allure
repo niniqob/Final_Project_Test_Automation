@@ -1,0 +1,23 @@
+Step 1 – Run the Test Suites:
+
+Run the API suite:
+full_coverage_API.xml test
+
+Run the UI suite:
+full_coverage_UI.xml test
+
+OR Both Suit Together
+full_coverage.xml test
+
+Step 2 – Generate the Allure Report:
+
+After test execution finishes, generate the report with:
+allure generate target/allure-results -o target/allure-report --clean
+
+Step 3 – Open the Allure Report:
+
+Option A – Open the index.html file manually:
+target/allure-report/index.html
+
+Option B – Open the report through Allure:
+allure open target/allure-report
